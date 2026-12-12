@@ -13,7 +13,7 @@ router = Router()
 
 # Твои контакты и ID для безлимитного режима 24/7
 DEV_USERNAME = "@jensheny"
-PORTFOLIO_CHANNEL = "https://t.me/+7NIkcum_v19mMjEy"
+PORTFOLIO_CHANNEL = "https://t.me/jensheny_dev"
 VIP_IDS = [636499482]
 DEMO_MSG_LIMIT = 15  # Максимум сообщений для одного гостя в демо-режиме
 
